@@ -12,8 +12,8 @@
 
  Copyright (C) 2026  A.J. Koning
 
- User: Arjan Koning
- Date: 2026-10-25
+ User: Brett Marcoux
+ Date: 2026-12-01
 
  ########## USER INPUT ##########
 
@@ -29,10 +29,10 @@
 
  Keyword           Value   Variable     Explanation
 
- user      Arjan Koning    user         user for this calculation
+ user      Brett Marcoux   user         user for this calculation
  source    ISOTOPIA        source       source for this calculation
  format    YANDF-0.4       oformat      format for output
- crosspath /home/natem297/nuclear/isotopia.libs/   crosspath    directory containing cross sections 
+ crosspath <ISOTOPIA_LIBS>/   crosspath    directory containing cross sections 
  #
  # Nuclear reaction
  #
@@ -220,8 +220,8 @@ file: Cr053.act.069
 
  Copyright (C) 2026  A.J. Koning
 
- User: Arjan Koning
- Date: 2026-10-25
+ User: Brett Marcoux
+ Date: 2026-12-01
 
  ########## USER INPUT ##########
 
@@ -237,10 +237,10 @@ file: Cr053.act.069
 
  Keyword           Value   Variable     Explanation
 
- user      Arjan Koning    user         user for this calculation
+ user      Brett Marcoux   user         user for this calculation
  source    ISOTOPIA        source       source for this calculation
  format    YANDF-0.4       oformat      format for output
- crosspath /home/natem297/nuclear/isotopia.libs/   crosspath    directory containing cross sections 
+ crosspath <ISOTOPIA_LIBS>/   crosspath    directory containing cross sections 
  #
  # Nuclear reaction
  #
