@@ -116,3 +116,10 @@ clean
 /structure/source
 /structure/tools
 structure.setup
+
+
+# ============================================================
+# ISOTOPIA verify output
+# ============================================================
+
+samples/*/new/outputdiff
